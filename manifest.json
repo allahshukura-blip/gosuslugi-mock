@@ -1,0 +1,11 @@
+{
+  "title": "manifest",
+  "generator": "SaveAI format converter",
+  "format": "saveai.doc.v1",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "{\n  \"name\": \"Макет Госуслуг (учебный)\",\n  \"short_name\": \"Макет ГУ\",\n  \"start_url\": \"index.html\",\n  \"display\": \"standalone\",\n  \"background_color\": \"#0b0e14\",\n  \"theme_color\": \"#0b0e14\",\n  \"icons\": []\n}"
+    }
+  ]
+}
